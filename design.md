@@ -31,4 +31,12 @@ Bij schets 3 probeer ik verschillende layout voor de detailpagina van de quote. 
 #### Shets 4
 Hier had ik verschillende schetsen gemaakt voor een mogelijke prototypes. Ze zijn allerlei manieren hoe ik de quotes kan laten weergeven. Mijn voorkeureen waren design 2 en Design 5. Ik ga ze samen combineren tot een geheel. 
 
+
+---
+
+## Wireflow
+
+
+## Breakdownschets
+
 [Hue 1](https://huemint.com/website-2/#palette=f7f6f4-282727-ed2f1e-1d7377)
