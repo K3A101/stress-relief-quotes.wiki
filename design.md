@@ -35,8 +35,13 @@ Hier had ik verschillende schetsen gemaakt voor een mogelijke prototypes. Ze zij
 ---
 
 ## Wireflow
+<img src="../spa/images/userflow.jpg">
 
 
 ## Breakdownschets
+<img src="../spa/images/breakdownschets.jpg">
+
+#### Toelichting
+Nadat ik mijn idee heb gekozen, heb ik een breakdown schets en een wireflow gemaakt. In de Wireflow komen de interactie van de gebruiker met de applicatie.  Bij de breakdownschets ging ik kijken naar het structuur pagina. Bijvoorbeeld welke HTML element ga ik  gebruiken en waarvoor. Welke css properties properties en hoe ik de one page interactiever kan maken.  
 
 [Hue 1](https://huemint.com/website-2/#palette=f7f6f4-282727-ed2f1e-1d7377)
