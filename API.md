@@ -1,6 +1,6 @@
 # Quotes Api
 
-# Inleiding
+## Inleiding
 
 De quotes api ging stuk  en ik moest een nieuwe api toevoegen in mijn webappliatie. IK heb gekozen om zelf een api te maken met behulp van google sheets. De google sheet werk als een  backend database. 
 
@@ -12,7 +12,7 @@ Voor mijn project heb ik zelf een api gemaakt met behulp van google sheet en de 
 
 - Data invullen in google sheets
     
-   <img src="../images/quote-api-spreadsheet.png">
+   <img src="https://github.com/K3A101/stress-relief-quotes/blob/main/spa/images/quote-api-spreadsheet.png">
     
 - De header is vetgedrukt en die is de objectnaam. Ik heb ook de eerste row gevriesd want anders krijg foutmelding
 - Verder heb ik mijn spreadsheats gepubliceerd op de web
