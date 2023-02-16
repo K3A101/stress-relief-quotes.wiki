@@ -8,7 +8,7 @@
 ## Idee 
 Ik ga een single web app maken waar studenten verschillende quotes kan bekijken om hun deadlines te doormaken. De quotes zijn van verschillende designers die ook in de industrie werkte.
 
-<img src="../spa/images/schets1.png">
+<img src="./spa/images/schets1.png">
 
 #### Schets 1
 
