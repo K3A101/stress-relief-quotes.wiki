@@ -1,1 +1,2 @@
-Welcome to the stress-relief-quotes wiki!
+# Design quotes
+
