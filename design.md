@@ -72,4 +72,13 @@ Bij de empty state ga ik gebruik maken van een animatie die aangeeft dat de gebr
 ## Wireflow met ui Stack
 <img src="https://github.com/K3A101/stress-relief-quotes/blob/main/spa/images/wireflow-met-ui-stack.jpg">
 
+---
+## Design
+Hieronder staat het design van de design quotes app. Hier bij had ik ook nagedacht aan de UI stactk die darbij horen zoals de empty state, loading state en de error state.  
+
+<img src="./spa/images/app-designs-screen.png">
+
+Verder heb ik ook een design bedacht voor groter schermen. Hier verandert alleen de layout. Hier ga je vertical scrollen.
+
+<img src="./spa/images/desktop-design.png">
 
