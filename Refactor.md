@@ -55,5 +55,5 @@ Ik had eerst de html, in de jaascript geschreven en met `insertAdjacentHTML()` p
 
 ### Stappen
 1. eerst selecteer ik de secttion waar ik de content wil plaatsen met `getElementByID()`
-1. Ik maak een lege html variabel.
-1. Daarna maak ik een loop voor 
+1. Ik maak een lege html variabel. 
+1. Daarna maak ik een loop voor om alle data  te renderen in mijn html bestand
