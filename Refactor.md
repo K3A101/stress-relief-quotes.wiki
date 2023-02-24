@@ -47,3 +47,13 @@ export function fetchData() {
 }
 
 ```
+--- 
+## render.js
+
+In mijn render.js heb ik een functie die ervor zorgt dat de data uit de API, op de html wordt gerendered. 
+Ik had eerst de html, in de jaascript geschreven en met `insertAdjacentHTML()` plaatst ik de data in mijn HTML document. 
+
+### Stappen
+1. eerst selecteer ik de secttion waar ik de content wil plaatsen met `getElementByID()`
+1. Ik maak een lege html variabel.
+1. Daarna maak ik een loop voor 
