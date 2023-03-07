@@ -86,5 +86,5 @@ Verder heb ik ook een design bedacht voor groter schermen. Hier verandert alleen
 ## Design in Figma versie 2
 Na enkele pogingen heb ik een andere versie gemaakt aan mijn design. De tags staan nu in een dropdownlist in plaats van naast elkaar. Verder heb ik een aboutpagina toegvoegd met een korte beschrijving van de applicatie zelf. 
 
-![versie 2 mobiel](https://github.com/K3A101/stress-relief-quotes/blob/main/spa/images/mobile-v2.png)![Versie 2 desktop](https://github.com/K3A101/stress-relief-quotes/blob/main/spa/images/desktop-v2.png)
+![versie 2 design mobiel](https://github.com/K3A101/stress-relief-quotes/blob/main/spa/images/design-v2.png)
 
