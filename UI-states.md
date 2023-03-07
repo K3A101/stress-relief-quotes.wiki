@@ -44,7 +44,7 @@ function fetchData() {
    
     }
 ```
-### displayErrorNessage
+### Zichtbare foutmelding
 In mijn volgende error state heb ik ook de onderdeel waar ik de foutmelding op te HTML pagina te zien krijgen. Hiermee heb ik alles in de `displayErrorMessage()` functie gebplaatst. Deze functie staat onder de catch() van de fetch Api.
 
 Wat ik doet is, ik selecteer de main uit de html en dan voeg ik een p element met de foutmelding in de main 
@@ -70,7 +70,7 @@ Mijn loading state wordt activeert wanneer de pagina aan het laden is, voordat d
 In mijn htmp heb ik bij elke element die ik wil tovoegen in mijn skeleton screen loader, een class en een id gegeven. Dat was mijn plan in het begin maar ik moest per element een aprte functie laten maken zodat het werkt.
 
 
-### showLoader
+### Loader
 Voor de quotes heb ik een div in de Html gemaakt, met de `class="loading loading-content"`. Dit  wordt de loading content, heeft dezelfde groote als  de quotes container. In mijn javascript heb ik dan class `.display` laten maken met die de loader verbergt na  1 seconde met `setTimeout()`.De hele showloader functie heb ik gezet voor de fetch.
 
 ```html
@@ -137,7 +137,7 @@ function fetchData() {
 
 ```
 
-### replaceUserImg
+### Skeleton screen voor gebruikers avatar
 Ik kon niet hetzelfde principe gebruiken zoals bij de `showloader()` functie.
 Dus ik  heb hulp gevraagd bij chatgpt. In mijn project staat helemaal bovenaan een gebruikers avatar. Het gaaf vanuit de gebruiker ingelogd is. Ik wilde doe alsof de foto aan het laden is. Dus ik heb in de `replaceUserImg()` functie de lege  afbeelding container geselecteerd en daarna met new Image,de achtergond van de container verplaatsen met een backgound-image in css. Dus dit gebeurd met de load event. 
 
@@ -157,7 +157,33 @@ function replaceUserImg() {
 ```
 
 
-### replaceUserName en replaceAppName
+### Skeleton screen voor gebruikersnaam en applicatie naam
+Hier gebeurde hetzelfde bij de vorige functie maar dit keer is het met tekst. De defaultstae van de gebruikersnaam en de  applicatienaam is verborgen totdat de pagina is helemaal geladen. En dat duurt een enkele seconden. Als er een slechte verbinding is dan duurt het wat langer. Dus ik selecteer de elementen in de html pagina en daarna worden inhoud van de elementen verplaatst met de tekst die ik zichtbaar wil laten maken. 
+
+```javascript
+// Wanneer de pagina geladen is wordt de titel design quotes zichtbaar
+export function replaceAppName() {
+    const textTitle = document.getElementById("text-title");
+    // const appTitle = document.querySelector('loading-app-name');
+
+    window.addEventListener('load', () => {
+        textTitle.innerHTML = `Design <span>quotes</span>`;
+        textTitle.classList.remove('loading-app-name');
+    })
+}
+
+//Wanneer de paginageladen is wordt de gebruikersnaam zichtbaar
+export function replaceUserName() {
+    const username = document.getElementById('username');
+
+    window.addEventListener('load', () => {
+        username.innerHTML =`Hi Keisha,`;
+        username.classList.remove('loading-username');
+    })
+}
+
+
+```
 
 
 ## Zero state
