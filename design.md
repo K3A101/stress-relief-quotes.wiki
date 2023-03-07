@@ -73,7 +73,7 @@ Bij de empty state ga ik gebruik maken van een animatie die aangeeft dat de gebr
 <img src="https://github.com/K3A101/stress-relief-quotes/blob/main/spa/images/wireflow-met-ui-stack.jpg">
 
 ---
-## Design in Figma
+## Design in Figma versie 1
 Hieronder staat het design van de design quotes app. Hier bij had ik ook nagedacht aan de UI stack die daarbij horen zoals de empty state, loading state en de error state.  
 
 <img src="https://github.com/K3A101/stress-relief-quotes/blob/main/spa/images/app-designs-screen.png">
@@ -81,4 +81,10 @@ Hieronder staat het design van de design quotes app. Hier bij had ik ook nagedac
 Verder heb ik ook een design bedacht voor groter schermen. Hier verandert alleen de layout. Hier ga je vertical scrollen.
 
 <img src="https://github.com/K3A101/stress-relief-quotes/blob/main/spa/images/desktop-design.png">
+
+---
+## Design in Figma versie 2
+Na enkele pogingen heb ik een andere versie gemaakt aan mijn design. De tags staan nu in een dropdownlist in plaats van naast elkaar. Verder heb ik een aboutpagina toegvoegd met een korte beschrijving van de applicatie zelf. 
+
+
 
