@@ -23,6 +23,98 @@ De `checkError()` functie worden in de fetchData() functie gezet, voordat de dat
 
 ```javascript
 //api.js
+
+function fetchData() {
+    showLoader()
+    fetch('https://opensheet.elk.sh/14joQ9h8M0ydoJJ-fNYN68ls3TWPCvk8ZvBJvUXpF1cQ/sheet1')
+        .then(checkError)
+        .then((data) => {
+
+            addTags(data)
+            addData(data)
+          
+        })
+        .catch((error) => {
+
+
+
+            displayErrorMessage()
+
+        });
+   
+    }
+```
+### displayErrorNessage
+In mijn volgende error state heb ik ook de onderdeel waar ik de foutmelding op te HTML pagina te zien krijgen. Hiermee heb ik alles in de `displayErrorMessage()` functie gebplaatst. Deze functie staat onder de catch() van de fetch Api.
+
+Wat ik doet is, ik selecteer de main uit de html en dan voeg ik een p element met de foutmelding in de main 
+met `insertAdjacentHTML()`.
+Wanneer een error komt in het loaden van de data, krijg je de foutmelding te zien. 
+
+```javascript
+//states.js
+    const theMain = document.querySelector('main');
+   let pElement = `
+      <p id="error-message"><span class="material-symbols-outlined">
+            refresh
+        </span> There seems to be an error, reload the page please.</p> 
+   `;
+
+   theMain.insertAdjacentHTML('beforeend', `${pElement}`);
+```
+
+
+## Loading state
+Mijn loading state wordt activeert wanneer de pagina aan het laden is, voordat de data zichtbaar wordt. Wat gebeurd is dat de content krijgt een donkergroene achtergrond, die aangeeft dat de content een dynamische data heeft, die wordt aangepast. 
+
+In mijn htmp heb ik bij elke element die ik wil tovoegen in mijn skeleton screen loader, een class en een id gegeven. Dat was mijn plan in het begin maar ik moest per element een aprte functie laten maken zodat het werkt.
+
+
+### showLoader
+Voor de quotes heb ik een div in de Html gemaakt, met de `class="loading loading-content"`. Dit  wordt de loading content, heeft dezelfde groote als  de quotes container. In mijn javascript heb ik dan class `.display` laten maken met die de loader verbergt na  1 seconde met `setTimeout()`.De hele showloader functie heb ik gezet voor de fetch.
+
+```html
+<!-- index.html--!>
+  <div class="loading loading-content"></div>
+```
+
+
+```css
+/* style.css*/
+
+.loading.loading-content {
+  width: 80vw;
+  height: 60vh;
+  aspect-ratio: 1;
+  border-radius: 3em;
+  padding: 1em;
+  background-color: var(--donker-groen);
+  display: none;
+  justify-content: center;
+}
+
+.loading.display {
+  display: block;
+}
+
+
+
+```
+
+```javascript
+//states.js
+ function showLoader() {
+    const loader = document.querySelectorAll('.loading');
+    loader.forEach(item => {
+        item.classList.add("display");
+        setTimeout(() => {
+            item.classList.remove("display");
+        }, 1000)
+    })
+
+}
+
+//api.js
 function fetchData() {
     showLoader()
     fetch('https://opensheet.elk.sh/14joQ9h8M0ydoJJ-fNYN68ls3TWPCvk8ZvBJvUXpF1cQ/sheet1')
@@ -44,26 +136,28 @@ function fetchData() {
     }
 
 ```
-### displayErrorNessage
-In mijn volgende error state heb ik ook de onderdeel waar ik de foutmelding op te HTML pagina te zien krijgen. Hiermee heb ik alles in de `displayErrorMessage()` functie gebplaatst. Deze functie staat onder de catch() van de fetch Api.
 
-Wat ik doet is, ik selecteer de main uit de html en dan voeg ik een p element met de foutmelding in de main 
-met `insertAdjacentHTML()`.
-Wanneer een error komt in het loaden van de data, krijg je de foutmelding te zien. 
+### replaceUserImg
+Ik kon niet hetzelfde principe gebruiken zoals bij de `showloader()` functie.
+Dus ik  heb hulp gevraagd bij chatgpt. In mijn project staat helemaal bovenaan een gebruikers avatar. Het gaaf vanuit de gebruiker ingelogd is. Ik wilde doe alsof de foto aan het laden is. Dus ik heb in de `replaceUserImg()` functie de lege  afbeelding container geselecteerd en daarna met new Image,de achtergond van de container verplaatsen met een backgound-image in css. Dus dit gebeurd met de load event. 
 
-```javascipt
-//states.js
-    const theMain = document.querySelector('main');
-   let pElement = `
-      <p id="error-message"><span class="material-symbols-outlined">
-            refresh
-        </span> There seems to be an error, reload the page please.</p> 
-   `;
+```javascript
+function replaceUserImg() {
+    const imageContainer = document.getElementById('image-container');
+    // Hier maak ik een nieuwe img tag
+    const image = new Image()
+    image.src = "../spa/images/mijn-foto.jpg";
+    image.addEventListener('load', () => {
+        imageContainer.style.backgroundImage = `url(${image.src})`; /* Replace the background color with the loaded image */
+        imageContainer.classList.remove('placeholder');
+    })
 
-   theMain.insertAdjacentHTML('beforeend', `${pElement}`);
+}
+
 ```
 
 
-## Loading state
+### replaceUserName en replaceAppName
+
 
 ## Zero state
