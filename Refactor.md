@@ -2,6 +2,16 @@
 Refactoren betekent herstructureren. Ik heb mijn javaschript codes geplits in modules. De modules worden geexporteerd eb importeerd waar nodig.
 Het bedoeling hiermee is om de code  leesbaar te maken met. 
 
+
+## Inhoud
+- [Refactor code](https://github.com/K3A101/stress-relief-quotes/wiki/Refactor#refactor-code)
+- [API.js](https://github.com/K3A101/stress-relief-quotes/wiki/Refactor#apijs)
+- [Render.js](https://github.com/K3A101/stress-relief-quotes/wiki/Refactor#renderjs)
+- [Router.js](https://github.com/K3A101/stress-relief-quotes/wiki/Refactor#routerjs)
+- [States.js](https://github.com/K3A101/stress-relief-quotes/wiki/Refactor#statesjs)
+- [Main.js](https://github.com/K3A101/stress-relief-quotes/wiki/Refactor#mainjs)
+---
+
 Ik heb mijn code geplitst in de volgende bestanden:
 - api.js
 - render.js
