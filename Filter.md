@@ -1,5 +1,6 @@
 # Data Manipulatie
 
+
 ```javascript
 
 const searchInput = document.getElementById('search');
