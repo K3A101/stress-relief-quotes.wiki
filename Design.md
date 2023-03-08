@@ -1,11 +1,21 @@
 
 # Design quotes 
- 
+ ## Inhoud
+- [User Story](https://github.com/K3A101/stress-relief-quotes/wiki/design#user-story)
+- [Idee 1](https://github.com/K3A101/stress-relief-quotes/wiki/design#idee-1)
+- [Wireflow oude versie](https://github.com/K3A101/stress-relief-quotes/wiki/design#wireflow)
+- [Breakdownschets](https://github.com/K3A101/stress-relief-quotes/wiki/design#breakdownschets)
+- [Idee 2](https://github.com/K3A101/stress-relief-quotes/wiki/design#idee-2)
+- [UI Stack schets](https://github.com/K3A101/stress-relief-quotes/wiki/design#ui-stack)
+- [Wireflow met UI stack](https://github.com/K3A101/stress-relief-quotes/wiki/design#wireflow-met-ui-stack)
+- [Design in Figma versie 1](https://github.com/K3A101/stress-relief-quotes/wiki/design#design-in-figma-versie-1)
+- [Design in figma versie 2](https://github.com/K3A101/stress-relief-quotes/wiki/design#design-in-figma-versie-2)
 
+---
 ## User story
 > Als student digital design, wil ik inspirerende web design quotes kunnen bekijken, zodat ik weer een beetje energie krijg wanneer ik het even niet meer zie zitten met al die hard-core deadlines die op me afkomen.
 
-## Idee 
+## Idee 1
 Ik ga een single web app maken waar studenten verschillende quotes kan bekijken om hun deadlines te doormaken. De quotes zijn van verschillende designers die ook in de industrie werkte.
 
 
@@ -50,7 +60,7 @@ Nadat ik mijn idee heb gekozen, heb ik een breakdown schets en een wireflow gema
 
 ---
 
-# Idee 2
+## Idee 2
 ## Toelichting
 Ik heb heb het idee een beetje aangepast bij de layout. Hier kan de gebruiker de quotes swipen, i.p.v vertical scrollen. Dus je gaat vanuit dan je moet inloggen met je student email en heb je een persoonlijke pagina. Verder heb je de startpagina met de quotes. De quotes kun je filtreren op basis van onderwerp. 
 
