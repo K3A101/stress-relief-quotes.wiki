@@ -1,5 +1,12 @@
 # Quotes Api
 
+## Inhoud
+- [lnleiding](https://github.com/K3A101/stress-relief-quotes/wiki/API#inleiding)
+- [Hoe maak je een eigen Api](https://github.com/K3A101/stress-relief-quotes/wiki/API#hoe-maak-je-een-eigen-api)
+- [Stappen](https://github.com/K3A101/stress-relief-quotes/wiki/API#stappen)
+- [Bronnen](https://github.com/K3A101/stress-relief-quotes/wiki/API#bronnen)
+
+---
 ## Inleiding
 
 De quotes api ging stuk  en ik moest een nieuwe api toevoegen in mijn webappliatie. IK heb gekozen om zelf een api te maken met behulp van google sheets. De google sheet werk als een  backend database. 
