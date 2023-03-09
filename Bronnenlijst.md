@@ -13,3 +13,9 @@
 - How to use the Fetch API with vanilla JS. (2019, 10 september). Go Make Things. https://gomakethings.com/how-to-use-the-fetch-api-with-vanilla-js/
 - Easy Creation of HTML with JavaScript’s Template Strings. (2016, 18 oktober). Wes Bos. https://wesbos.com/template-strings-html
 - Error handling while using native fetch API in JavaScript. (z.d.-b). Learn with Param. https://learnwithparam.com/blog/how-to-handle-fetch-errors/
+- Copes, F. (z.d.). Introduction to ES modules. Flavio Copes. https://flaviocopes.com/es-modules/
+- JavaScript modules - JavaScript | MDN. (2023, 21 februari). https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules
+- Hurff, S. (2019, 17 juni). How to fix a bad user interface. Scott Hurff. https://www.scotthurff.com/posts/why-your-user-interface-is-awkward-youre-ignoring-the-ui-stack/
+- H. (2022, 22 februari). Custom Loading Animation on Fetch Call in Vanilla Javascript / CSS / HTML 5. DEV Community. https://dev.to/hariseldon27/custom-loading-animation-on-fetch-call-in-vanilla-javascript-css-html-5-1a9n
+- Web Dev Simplified. (2019, 2 februari). 8 Must Know JavaScript Array Methods [Video]. YouTube. https://www.youtube.com/watch?v=R8rmfD9Y5-c
+- Naeem, S. (2018, 17 mei). Advanced Data Manipulation in Javascript - Subhan Naeem - Medium [Video]. Medium. https://medium.com/@sub.metu/advanced-data-manipulation-javascript-b309fd008c6d
