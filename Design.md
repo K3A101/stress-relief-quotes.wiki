@@ -103,6 +103,7 @@ Na enkele pogingen heb ik een andere versie gemaakt aan mijn design. De tags sta
 ---
 
 ## Design in Figma versie 3
+In de derde versie heb ik de searchbar niet verborgen zodat de filter functie werkt. 
 ![versie 2 design mobiel](https://github.com/K3A101/stress-relief-quotes/blob/main/spa/images/design-v3.png)
 
 ![versie 2 design mobiel](https://github.com/K3A101/stress-relief-quotes/blob/main/spa/images/desktop-v3.png)
