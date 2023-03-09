@@ -8,4 +8,4 @@ Inhoud
 * [Routing](https://github.com/K3A101/stress-relief-quotes/wiki/Routing)
 * [UI states](https://github.com/K3A101/stress-relief-quotes/wiki/UI-states)
 * [Filter functionaliteit](https://github.com/K3A101/stress-relief-quotes/wiki/Filter)
-* [Bronnenlijst]()
+* [Bronnenlijst](https://github.com/K3A101/stress-relief-quotes/wiki/Bronnenlijst)
