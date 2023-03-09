@@ -36,7 +36,7 @@ fetch('https://opensheet.elk.sh/14joQ9h8M0ydoJJ-fNYN68ls3TWPCvk8ZvBJvUXpF1cQ/she
 .then(response => response.json())
 .then(data => {
     newArray = data;
-    updateDisplayData(newArray)
+    updateFilterData(newArray)
 })
 .catch(error => console.error(error));
 
@@ -55,7 +55,7 @@ searchInput.addEventListener('input', ()=> {
             //  item.tags.toLowerCase().includes(query);
         });
         
-                updateDisplayData(filteredArray)
+                updateFilterData(filteredArray)
     }
 });
 
@@ -65,7 +65,7 @@ searchInput.addEventListener('input', ()=> {
 Uiteindelijk heb ik een functie gemaakt waarvan ik de gefitreerde Array op de HTML pagina laat komen.
 
 ```javascript
-function updateDisplayData(data) {
+function updateFilterData(data) {
     theContent.innerHTML = '';
 
 
@@ -106,7 +106,7 @@ fetch('https://opensheet.elk.sh/14joQ9h8M0ydoJJ-fNYN68ls3TWPCvk8ZvBJvUXpF1cQ/she
 .then(response => response.json())
 .then(data => {
     newArray = data;
-    updateDisplayData(newArray)
+    updateFilterData(newArray)
 })
 .catch(error => console.error(error));
 
@@ -119,12 +119,12 @@ searchInput.addEventListener('input', ()=> {
             //  item.tags.toLowerCase().includes(query);
         });
         
-                updateDisplayData(filteredArray)
+                updateFilterData(filteredArray)
     }
 });
 
 
-function updateDisplayData(data) {
+function updateFilterData(data) {
     theContent.innerHTML = '';
 
 
