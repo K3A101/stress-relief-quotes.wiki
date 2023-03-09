@@ -10,7 +10,7 @@ Het bedoeling hiermee is om de code  leesbaar te maken met.
 - [Router.js](https://github.com/K3A101/stress-relief-quotes/wiki/Refactor#routerjs)
 - [States.js](https://github.com/K3A101/stress-relief-quotes/wiki/Refactor#statesjs)
 - [Main.js](https://github.com/K3A101/stress-relief-quotes/wiki/Refactor#mainjs)
-- [Bronnen]()
+- [Bronnen](https://github.com/K3A101/stress-relief-quotes/wiki/Refactor#bronnen)
 ---
 
 Ik heb mijn code geplitst in de volgende bestanden:
