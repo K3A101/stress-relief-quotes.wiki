@@ -14,7 +14,7 @@ De quotes api ging stuk  en ik moest een nieuwe api toevoegen in mijn webappliat
 
 Voor mijn project heb ik zelf een api gemaakt met behulp van google sheet en de APi van [Ben Borgers](https://github.com/benborgers/opensheet#readme). Om de spreadsheets een json bestand te maken heb ik een aantal stappen doorgenomen. 
 
-### Stappen
+### Stappen om API te maken met google sheets
 
 - Data invullen in google sheets
 
