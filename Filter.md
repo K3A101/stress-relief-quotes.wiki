@@ -9,6 +9,8 @@ Om de data te manipuleren heb ik de `.filter()` methode gebruikt.
 - [Data halen met Fetch](https://github.com/K3A101/stress-relief-quotes/wiki/Filter#2-data-halen-met-fetch)
 - [Searchbar werkend maken](https://github.com/K3A101/stress-relief-quotes/wiki/Filter#3-searchbar-werkend-maken)
 - [De nieuwe array op de HTML pagina weergeven](https://github.com/K3A101/stress-relief-quotes/wiki/Filter#4-de-nieuwe-array-op-de-html-pagina-weergeven)
+- [Volledige code](https://github.com/K3A101/stress-relief-quotes/wiki/Filter#volledige-code)
+- [Bronnen](https://github.com/K3A101/stress-relief-quotes/wiki/Filter#bronnen)
 ---
 ## Idee
 Mijn idee was om met een searchbar quotes zoeken op basis van de naam van de auteur. En als je de naam intypt dan past de content zich aan de juiste criteria. 
