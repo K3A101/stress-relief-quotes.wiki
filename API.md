@@ -68,7 +68,7 @@ function fetchData() {
     }
 ```
 
-## Hoe wordt de HTML geschreven met de APi Data?
+## Hoe wordt de HTML geschreven met de API Data?
 Om de opgehaalde data van de API op de HTML pagina te laten zien, heb ik gebruikt gemaakt van template literals. Ik heb een functie `addData()` in mijn render.js bestand gemaakt. In de functie heb ik de section geselecteerd met `.getElementById()` om de data daarin te zetten. Verder heb ik een lege variabele `let html = '';`gemaakt. In die variabele wordt een html structuur geschreven. Het is een for Eachloop, dus alle objecten in de Array worden weergegeven. 
 Dus wat hier gebeurd is dat in de section met de id `#content`, wordt alle data in een article element geplaatst. Met `insertAdjacentHTML()` zet ik de html variabele in de DOM. Als Laaste wordt de `addData()` functie geroepen in de `FetchData()` functie. Hieronder is een stuk code hierover.
 
