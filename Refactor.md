@@ -9,7 +9,7 @@ Het bedoeling hiermee is om de code  leesbaar te maken met.
 - [Render.js](https://github.com/K3A101/stress-relief-quotes/wiki/Refactor#renderjs)
 - [Router.js](https://github.com/K3A101/stress-relief-quotes/wiki/Refactor#routerjs)
 - [States.js](https://github.com/K3A101/stress-relief-quotes/wiki/Refactor#statesjs)
-- [Filter.js]()
+- [Filter.js](https://github.com/K3A101/stress-relief-quotes/wiki/Refactor#filterjs)
 - [Main.js](https://github.com/K3A101/stress-relief-quotes/wiki/Refactor#mainjs)
 - [Bronnen](https://github.com/K3A101/stress-relief-quotes/wiki/Refactor#bronnen)
 ---
