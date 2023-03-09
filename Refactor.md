@@ -9,6 +9,7 @@ Het bedoeling hiermee is om de code  leesbaar te maken met.
 - [Render.js](https://github.com/K3A101/stress-relief-quotes/wiki/Refactor#renderjs)
 - [Router.js](https://github.com/K3A101/stress-relief-quotes/wiki/Refactor#routerjs)
 - [States.js](https://github.com/K3A101/stress-relief-quotes/wiki/Refactor#statesjs)
+- [Filter.js]()
 - [Main.js](https://github.com/K3A101/stress-relief-quotes/wiki/Refactor#mainjs)
 - [Bronnen](https://github.com/K3A101/stress-relief-quotes/wiki/Refactor#bronnen)
 ---
@@ -242,6 +243,29 @@ export function replaceAppName() {
 }
 
 ```
+---
+## Filter.js
+In de filter.js bestand, heb ik een functie dat ervoor zorgt dat de tags menu geopend wordt als die knop gelikt wordt. De `openFilter()` functie wordt geroepen in click eventlister die te vinden is in mijn main.js bestand.
+
+```javascript
+//filter.js
+export function addTags(data) {
+    const tagsContainer = document.querySelector('header section:nth-of-type(2) ul');
+
+    let listItem = ''
+data.forEach(item => {
+  listItem = `<li>${item.tags}</li>`;
+
+  tagsContainer.insertAdjacentHTML('beforeend', `${listItem}`)
+});
+}
+
+// Als je op de button filter klikt dan open je het filter nmenu met tags
+export function openFilter() {
+  const menu = document.querySelector('header section:nth-of-type(2) ul');
+  menu.classList.toggle('show-container');
+}
+```
 --- 
 ## Main.js
 In me main.js wordt alleen de states.js functie, API en de router geimporteerd.
@@ -250,10 +274,12 @@ In me main.js wordt alleen de states.js functie, API en de router geimporteerd.
 import { fetchData } from "./modules/api.js";
 import { replaceUserImg, replaceAppName, replaceUserName } from "./modules/states.js";
 import { onRouteChanged } from "./modules/router.js";
-import { updateDisplayData } from "./modules/render.js";
+import { updateFilterData } from "./modules/render.js";
+import { openFilter } from "./modules/filter.js";
 
 //Variabele
 const searchInput = document.getElementById('search');
+const filterButton = document.querySelector(' button');
 let newArray = [];
 
 // functies
@@ -280,13 +306,14 @@ function filterDataByName(){
 .catch(error => console.error(error));
 }
 
+// Eventlisteners
 searchInput.addEventListener('input', ()=> {
     const query = searchInput.value.toLowerCase();
 
     if(newArray.length > 0) {
         const filteredArray = newArray.filter(item => {
              return item.author.toLowerCase().includes(query);
-            //  item.tags.toLowerCase().includes(query);
+           
         });
         
                 updateFilterData(filteredArray)
@@ -294,10 +321,13 @@ searchInput.addEventListener('input', ()=> {
     
 });
 
+filterButton.addEventListener('click', openFilter);
 //router
 window.addEventListener("hashchange", onRouteChanged)
 
 // Bron: https://dev.to/vaishnavs/displaying-loading-animation-on-fetch-api-calls-1e5m
+//Bron: https://flaviocopes.com/es-modules/
+//Bron: https://www.youtube.com/watch?v=R8rmfD9Y5-c
 ```
 ---
 ### Bronnen
