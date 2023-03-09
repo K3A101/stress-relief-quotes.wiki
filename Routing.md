@@ -5,7 +5,7 @@ In mijn project heb ik gebruikt gemaakt van de hashchange event.
 
 ## Inhoud
 - [Hoe werkt het](https://github.com/K3A101/stress-relief-quotes/wiki/Routing#hoe-werkt-het)
-- [Bronnen]()
+- [Bronnen](https://github.com/K3A101/stress-relief-quotes/wiki/Routing#bronnen)
 ---
 ## Hoe werkt het
 Om de hashchange event te gebruiken, heb ik een functie gemaakt en daarin de bepaalde elementen gebruikt.
