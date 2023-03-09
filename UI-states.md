@@ -3,7 +3,7 @@ In mijn project hebben ik gebruikt gemaakt van de UI Stack. De UI stack bestaat 
 
 ## Inhoud
 - [Error state](https://github.com/K3A101/stress-relief-quotes/wiki/UI-states#error-state)
-- [Check response satus]()
+- [Check response satus](https://github.com/K3A101/stress-relief-quotes/wiki/UI-states#check-response-status)
 - [Zichtbare foutmelding](https://github.com/K3A101/stress-relief-quotes/wiki/UI-states#zichtbare-foutmelding)
 - [Loading state](https://github.com/K3A101/stress-relief-quotes/wiki/UI-states#loading-state)
 - [Loader](https://github.com/K3A101/stress-relief-quotes/wiki/UI-states#loader)
@@ -200,3 +200,6 @@ export function replaceUserName() {
 ## Zero state
 Zero state is de status van de pagina wanneer de gebruiker voor het eerst de applicatie bezoekt. Hieronder ziet u een voorbeeld van mijn zero state. Wanneer de data geladen wordt, wordt er een instructie aangegeven dat de gebruiker moet swipen om de quotes te zien. Wat ik nog wilde toeveoegen is pop up die het gebruiker een korte toelichting geeft over de app.  
 ![Zero state](https://github.com/K3A101/stress-relief-quotes/blob/main/spa/images/design-v2.png)
+
+---
+### Bronnen
