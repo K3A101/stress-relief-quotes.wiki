@@ -10,6 +10,7 @@
 - [Wireflow met UI stack](https://github.com/K3A101/stress-relief-quotes/wiki/design#wireflow-met-ui-stack)
 - [Design in Figma versie 1](https://github.com/K3A101/stress-relief-quotes/wiki/design#design-in-figma-versie-1)
 - [Design in figma versie 2](https://github.com/K3A101/stress-relief-quotes/wiki/design#design-in-figma-versie-2)
+- [Design in figma versie 3](https://github.com/K3A101/stress-relief-quotes/wiki/design#design-in-figma-versie-3)
 - [Bronnen](https://github.com/K3A101/stress-relief-quotes/wiki/Design#bronnen)
 ---
 ## User story
@@ -97,8 +98,14 @@ Verder heb ik ook een design bedacht voor groter schermen. Hier verandert alleen
 Na enkele pogingen heb ik een andere versie gemaakt aan mijn design. De tags staan nu in een dropdownlist in plaats van naast elkaar. Verder heb ik een aboutpagina toegvoegd met een korte beschrijving van de applicatie zelf. 
 
 ![versie 2 design mobiel](https://github.com/K3A101/stress-relief-quotes/blob/main/spa/images/design-v2.png)
+
+![versie 2 design mobiel](https://github.com/K3A101/stress-relief-quotes/blob/main/spa/images/desktop-v2.png)
 ---
 
+## Design in Figma versie 3
+![versie 2 design mobiel](https://github.com/K3A101/stress-relief-quotes/blob/main/spa/images/design-v3.png)
+
+![versie 2 design mobiel](https://github.com/K3A101/stress-relief-quotes/blob/main/spa/images/desktop-v3.png)
 ### Bronnen
 - https://app.uxcel.com/courses/designing-wireframes/what-are-wireflows-804
 - http://agilemodeling.com/style/activityDiagram.htm
