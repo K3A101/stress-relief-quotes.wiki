@@ -5,7 +5,7 @@
 - [Hoe maak je een eigen Api](https://github.com/K3A101/stress-relief-quotes/wiki/API#hoe-maak-je-een-eigen-api)
 - [Stappen om API te maken met google sheets](https://github.com/K3A101/stress-relief-quotes/wiki/API#stappen-om-api-te-maken-met-google-sheets)
 - [Data ophalen met Fetch](https://github.com/K3A101/stress-relief-quotes/wiki/API#data-ophalen-met-fetch)
-- 
+- [Hoe wordt de HTML geschreven met de API Data](https://github.com/K3A101/stress-relief-quotes/wiki/API#hoe-wordt-de-html-geschreven-met-de-api-data)
 - [Bronnen](https://github.com/K3A101/stress-relief-quotes/wiki/API#bronnen)
 
 ---
