@@ -1,4 +1,9 @@
 # Design quotes
+## Inhoud
+- [De opdracht](https://github.com/K3A101/stress-relief-quotes/wiki#de-opdracht)
+- [User Story](https://github.com/K3A101/stress-relief-quotes/wiki#user-story)
+- [Idee](https://github.com/K3A101/stress-relief-quotes/wiki#idee)
+---
 
 ## De opdracht 
 Voor de opdracht heb ik een single page gemaakt op basis van een user story. De single page is gemaakt met vanilla HTML, CSS en javascript. 
