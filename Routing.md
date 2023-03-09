@@ -3,7 +3,10 @@
 Routing is het mogelijkheid om binnen de single page te navigeren naar een andere pagina. 
 In mijn project heb ik gebruikt gemaakt van de hashchange event.
 
-
+## Inhoud
+- [Hoe werkt het](https://github.com/K3A101/stress-relief-quotes/wiki/Routing#hoe-werkt-het)
+- [Bronnen]()
+---
 ## Hoe werkt het
 Om de hashchange event te gebruiken, heb ik een functie gemaakt en daarin de bepaalde elementen gebruikt.
 
@@ -70,3 +73,7 @@ function onRouteChanged() {
 }
 
 ```
+---
+### Bronnen
+- https://developer.mozilla.org/en-US/docs/Web/API/Window/hashchange_event
+- https://dev.to/aminnairi/a-router-without-a-web-server-in-vanilla-javascript-3bmg
