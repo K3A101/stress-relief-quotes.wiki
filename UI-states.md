@@ -1,6 +1,17 @@
 # Ui states 
 In mijn project hebben ik gebruikt gemaakt van de UI Stack. De UI stack bestaat uit zero state, partial state, empty state, loading state en de error state. Wat ik heb uitgewerkt, zero state, error state en de loading state.  
 
+## Inhoud
+- [Error state]()
+- [CheckError]()
+- [Zichtbare foutmelding]()
+- [Loading state]()
+- [Loader]()
+- [Skeleton screen voor gebruikers avatar]()
+- [Skeleton screen voor gebruikersnaam en applicatie naam]()
+- [Zero state]()
+---
+
 ## Error state
 Ik heb verschillende manieren van error state gemaakt. Allemaal gebeurd in de fetch functie. Alle functie bevinden zich in de states.js bestand en ik heb ze geimporteerd in mijn api.js bestand. 
 
@@ -185,5 +196,6 @@ export function replaceUserName() {
 
 ```
 
-
 ## Zero state
+Zero state is de status van de pagina wanneer de gebruiker voor het eerst de applicatie bezoekt. Hieronder ziet u een voorbeeld van mijn zero state. Wanneer de data geladen wordt, wordt er een instructie aangegeven dat de gebruiker moet swipen om de quotes te zien. Wat ik nog wilde toeveoegen is pop up die het gebruiker een korte toelichting geeft over de app.  
+![Zero state](https://github.com/K3A101/stress-relief-quotes/blob/main/spa/images/design-v2.png)
