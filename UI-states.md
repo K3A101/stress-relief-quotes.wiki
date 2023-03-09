@@ -2,20 +2,21 @@
 In mijn project hebben ik gebruikt gemaakt van de UI Stack. De UI stack bestaat uit zero state, partial state, empty state, loading state en de error state. Wat ik heb uitgewerkt, zero state, error state en de loading state.  
 
 ## Inhoud
-- [Error state]()
-- [CheckError]()
-- [Zichtbare foutmelding]()
-- [Loading state]()
-- [Loader]()
-- [Skeleton screen voor gebruikers avatar]()
-- [Skeleton screen voor gebruikersnaam en applicatie naam]()
-- [Zero state]()
+- [Error state](https://github.com/K3A101/stress-relief-quotes/wiki/UI-states#error-state)
+- [Check response satus]()
+- [Zichtbare foutmelding](https://github.com/K3A101/stress-relief-quotes/wiki/UI-states#zichtbare-foutmelding)
+- [Loading state](https://github.com/K3A101/stress-relief-quotes/wiki/UI-states#loading-state)
+- [Loader](https://github.com/K3A101/stress-relief-quotes/wiki/UI-states#loader)
+- [Skeleton screen voor gebruikers avatar](https://github.com/K3A101/stress-relief-quotes/wiki/UI-states#skeleton-screen-voor-gebruikers-avatar)
+- [Skeleton screen voor gebruikersnaam en applicatie naam](https://github.com/K3A101/stress-relief-quotes/wiki/UI-states#skeleton-screen-voor-gebruikersnaam-en-applicatie-naam)
+- [Zero state](https://github.com/K3A101/stress-relief-quotes/wiki/UI-states#zero-state)
+- [Bronnen]()
 ---
 
 ## Error state
 Ik heb verschillende manieren van error state gemaakt. Allemaal gebeurd in de fetch functie. Alle functie bevinden zich in de states.js bestand en ik heb ze geimporteerd in mijn api.js bestand. 
 
-### CheckError
+### Check response status
 In de `checkError()` functie wordt gecheckt of de response tussen de status 200 en 299 is. Als dat zo is dan wordt de dat uit de api ghaald als een json(). Anders wordt er een error gemeld.  
 
 ```javascript
