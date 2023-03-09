@@ -1,4 +1,4 @@
-# Ui states 
+# UI states 
 In mijn project hebben ik gebruikt gemaakt van de UI Stack. De UI stack bestaat uit zero state, partial state, empty state, loading state en de error state. Wat ik heb uitgewerkt, zero state, error state en de loading state.  
 
 ## Inhoud
