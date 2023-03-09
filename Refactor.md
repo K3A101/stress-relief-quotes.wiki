@@ -19,6 +19,7 @@ Ik heb mijn code geplitst in de volgende bestanden:
 - render.js
 - router.js
 - states.js
+- Filter.js
 - main.js
 
 
