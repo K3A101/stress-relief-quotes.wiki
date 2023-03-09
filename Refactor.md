@@ -10,6 +10,7 @@ Het bedoeling hiermee is om de code  leesbaar te maken met.
 - [Router.js](https://github.com/K3A101/stress-relief-quotes/wiki/Refactor#routerjs)
 - [States.js](https://github.com/K3A101/stress-relief-quotes/wiki/Refactor#statesjs)
 - [Main.js](https://github.com/K3A101/stress-relief-quotes/wiki/Refactor#mainjs)
+- [Bronnen]()
 ---
 
 Ik heb mijn code geplitst in de volgende bestanden:
@@ -298,3 +299,7 @@ window.addEventListener("hashchange", onRouteChanged)
 
 // Bron: https://dev.to/vaishnavs/displaying-loading-animation-on-fetch-api-calls-1e5m
 ```
+---
+### Bronnen
+- https://flaviocopes.com/es-modules/
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules
