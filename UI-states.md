@@ -10,7 +10,7 @@ In mijn project hebben ik gebruikt gemaakt van de UI Stack. De UI stack bestaat 
 - [Skeleton screen voor gebruikers avatar](https://github.com/K3A101/stress-relief-quotes/wiki/UI-states#skeleton-screen-voor-gebruikers-avatar)
 - [Skeleton screen voor gebruikersnaam en applicatie naam](https://github.com/K3A101/stress-relief-quotes/wiki/UI-states#skeleton-screen-voor-gebruikersnaam-en-applicatie-naam)
 - [Zero state](https://github.com/K3A101/stress-relief-quotes/wiki/UI-states#zero-state)
-- [Bronnen]()
+- [Bronnen](https://github.com/K3A101/stress-relief-quotes/wiki/UI-states#bronnen)
 ---
 
 ## Error state
