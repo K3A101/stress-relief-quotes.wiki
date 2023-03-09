@@ -26,7 +26,7 @@ Ik ga een single web app maken waar studenten verschillende quotes kan bekijken 
 Hier had ik verschillende schetsen gemaakt voor een mogelijke prototypes. Ze zijn allerlei manieren hoe ik de quotes kan laten weergeven. Mijn voorkeureen waren design 2 en Design 5. Ik ga ze samen combineren tot een geheel. 
 
 
-<img src="https://github.com/K3A101/stress-relief-quotes/blob/main/spa)/images/schets2.png">
+<img src="https://github.com/K3A101/stress-relief-quotes/blob/main/spa/images/schets2.png">
 
 #### Schets 2
 Bij deze schets heb ik andere type layout geprobeerd, die ik kan gebruiken bij de desktop. De quotes is een belangrijke element op de pagina dus die moet groter op de pagina verschijnen. 
