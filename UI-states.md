@@ -206,3 +206,4 @@ Zero state is de status van de pagina wanneer de gebruiker voor het eerst de app
 - https://www.scotthurff.com/posts/why-your-user-interface-is-awkward-youre-ignoring-the-ui-stack/
 - https://learnwithparam.com/blog/how-to-handle-fetch-errors/
 - https://dev.to/hariseldon27/custom-loading-animation-on-fetch-call-in-vanilla-javascript-css-html-5-1a9n
+- https://dev.to/vaishnavs/displaying-loading-animation-on-fetch-api-calls-1e5m
