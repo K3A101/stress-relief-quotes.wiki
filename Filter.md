@@ -9,7 +9,7 @@ Om de data te manipuleren heb ik de `.filter()` methode gebruikt.
 ## Idee
 Mijn idee was om met een searchbar quotes zoeken op basis van de naam van de auteur. En als je de naam intypt dan past de content zich aan de juiste criteria. 
 
-## Stappen om de filter functie te maken
+## Stappen om de filter functionaliteit te maken
 ### 1. Zoekbalk uit de DOM halen
 Ten eerste heb ik de zoekbalk uit de HTMl geselecteerd en in de `searchInput` variabele opgeslagen. Verder heb ik de main van de dom geselecteert, waar de data gerendered moet worden. Als laatste heb ik een lege array gemaakt, die gevuld moet worden met de gefiltreerde data. 
 
