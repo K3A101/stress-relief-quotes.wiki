@@ -1,4 +1,5 @@
 Inhoud
+* [Inleiding](https://github.com/K3A101/stress-relief-quotes/wiki)
 * [Ideegeneratie](https://github.com/K3A101/stress-relief-quotes/wiki/design#idee)
 * [Design](https://github.com/K3A101/stress-relief-quotes/wiki/design#design-in-figma-versie-2)
 * [API](https://github.com/K3A101/stress-relief-quotes/wiki/API)
