@@ -141,6 +141,10 @@ function updateDisplayData(data) {
 
     theContent.insertAdjacentHTML('beforeend', html);
 }
+---
 
+### Bronnen
+- https://www.youtube.com/watch?v=R8rmfD9Y5-c
+- https://medium.com/@sub.metu/advanced-data-manipulation-javascript-b309fd008c6d
 
 ```
