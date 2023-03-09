@@ -4,7 +4,11 @@ Om de data te manipuleren heb ik de `.filter()` methode gebruikt.
 
 ## Inhoud
 - [Idee](https://github.com/K3A101/stress-relief-quotes/wiki/Filter#idee)
-- 
+- [Stappen om de filter functionalite te maken](https://github.com/K3A101/stress-relief-quotes/wiki/Filter#stappen-om-de-filter-functionaliteit-te-maken)
+- [Zoekbalk uit de DOM halen](https://github.com/K3A101/stress-relief-quotes/wiki/Filter#1-zoekbalk-uit-de-dom-halen)
+- [Data halen met Fetch](https://github.com/K3A101/stress-relief-quotes/wiki/Filter#2-data-halen-met-fetch)
+- [Searchbar werkend maken](https://github.com/K3A101/stress-relief-quotes/wiki/Filter#3-searchbar-werkend-maken)
+- [De nieuwe array op de HTML pagina weergeven](https://github.com/K3A101/stress-relief-quotes/wiki/Filter#4-de-nieuwe-array-op-de-html-pagina-weergeven)
 ---
 ## Idee
 Mijn idee was om met een searchbar quotes zoeken op basis van de naam van de auteur. En als je de naam intypt dan past de content zich aan de juiste criteria. 
@@ -152,3 +156,6 @@ function updateDisplayData(data) {
 - https://medium.com/@sub.metu/advanced-data-manipulation-javascript-b309fd008c6d
 
 ```
+### Bronnen
+- https://www.youtube.com/watch?v=R8rmfD9Y5-c
+- https://medium.com/@sub.metu/advanced-data-manipulation-javascript-b309fd008c6d
