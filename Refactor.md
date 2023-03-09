@@ -102,7 +102,7 @@ export function addData(data) {
 }
 
 // Voor de gefilterde data
-export function updateDisplayData(data) {
+export function updateFilterData(data) {
   const theContent = document.getElementById('content');
   theContent.innerHTML = '';
 
@@ -275,7 +275,7 @@ function filterDataByName(){
 .then(response => response.json())
 .then(data => {
     newArray = data;
-    updateDisplayData(newArray)
+    updateFilterData(newArray)
 })
 .catch(error => console.error(error));
 }
@@ -289,7 +289,7 @@ searchInput.addEventListener('input', ()=> {
             //  item.tags.toLowerCase().includes(query);
         });
         
-                updateDisplayData(filteredArray)
+                updateFilterData(filteredArray)
     }
     
 });
