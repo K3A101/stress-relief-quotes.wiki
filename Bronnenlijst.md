@@ -6,3 +6,10 @@
 - V. (2020, 2 december). Displaying loading animation on Fetch API calls. DEV Community. https://dev.to/vaishnavs/displaying-loading-animation-on-fetch-api-calls-1e5m
 - Error handling while using native fetch API in JavaScript. (z.d.). Learn with Param. https://learnwithparam.com/blog/how-to-handle-fetch-errors/
 - multiple content “pages” in single html file. (z.d.). Stack Overflow. https://stackoverflow.com/questions/39978986/multiple-content-pages-in-single-html-file
+- List of Quotes. (z.d.). Dribbble. https://dribbble.com/shots/7107131-List-of-Quotes
+- UML 2 Activity Diagramming Guidelines. (z.d.). AgileModeling.com. http://agilemodeling.com/style/activityDiagram.htm
+- Wireframing User Flow with Wireflows | Wireframing Academy | Balsamiq. (z.d.). https://balsamiq.com/learn/articles/wireflows/
+- Bradley, S. (2009, 15 december). Visual Hierarchy: How Well Does Your Design Communicate? - Vanseo Design. Vanseo Design. http://vanseodesign.com/web-design/visual-hierarchy/
+- How to use the Fetch API with vanilla JS. (2019, 10 september). Go Make Things. https://gomakethings.com/how-to-use-the-fetch-api-with-vanilla-js/
+- Easy Creation of HTML with JavaScript’s Template Strings. (2016, 18 oktober). Wes Bos. https://wesbos.com/template-strings-html
+- Error handling while using native fetch API in JavaScript. (z.d.-b). Learn with Param. https://learnwithparam.com/blog/how-to-handle-fetch-errors/
