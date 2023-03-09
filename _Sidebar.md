@@ -7,4 +7,5 @@ Inhoud
 * [Refactor](https://github.com/K3A101/stress-relief-quotes/wiki/Refactor)
 * [Routing](https://github.com/K3A101/stress-relief-quotes/wiki/Routing)
 * [UI states](https://github.com/K3A101/stress-relief-quotes/wiki/UI-states)
-* [Filter feature](https://github.com/K3A101/stress-relief-quotes/wiki/Filter)
+* [Filter functionaliteit](https://github.com/K3A101/stress-relief-quotes/wiki/Filter)
+* [Bronnenlijst]()
