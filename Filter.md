@@ -1,11 +1,15 @@
 # Data Manipulatie met filter(), map() en reduce.
 In mijn prototype heb ik een manier gevonden om de data uit de quotes API te manipuleren. Hiermee bedoel ik met het filtreren en of sorteren van de data. 
-Om de data te manipuleren heb ik de `.filter()` methode gebruikt. M
+Om de data te manipuleren heb ik de `.filter()` methode gebruikt. 
 
+## Inhoud
+- [Idee](https://github.com/K3A101/stress-relief-quotes/wiki/Filter#idee)
+- 
+---
 ## Idee
 Mijn idee was om met een searchbar quotes zoeken op basis van de naam van de auteur. En als je de naam intypt dan past de content zich aan de juiste criteria. 
 
-## Stappen
+## Stappen om de filter functie te maken
 ### 1. Zoekbalk uit de DOM halen
 Ten eerste heb ik de zoekbalk uit de HTMl geselecteerd en in de `searchInput` variabele opgeslagen. Verder heb ik de main van de dom geselecteert, waar de data gerendered moet worden. Als laatste heb ik een lege array gemaakt, die gevuld moet worden met de gefiltreerde data. 
 
